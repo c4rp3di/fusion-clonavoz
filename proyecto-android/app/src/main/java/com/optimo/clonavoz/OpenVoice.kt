@@ -136,6 +136,7 @@ class OpenVoice private constructor(
                 Registro.l("» cargando $nombre (" + File(dir, nombre).length() / 1048576 + " MB)... " + Registro.memoria())
                 val op = OrtSession.SessionOptions()
                 op.setIntraOpNumThreads(hilos)
+                op.setMemoryPatternOptimization(false)
                 val s = env.createSession(File(dir, nombre).absolutePath, op)
                 Registro.l("  $nombre cargado en " + (System.currentTimeMillis() - t0) + " ms. " + Registro.memoria())
                 Registro.l("  entradas: " + s.inputInfo.entries.joinToString(" | ") { it.key + " " + it.value.info })
