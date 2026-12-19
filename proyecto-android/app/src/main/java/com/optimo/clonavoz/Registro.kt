@@ -35,7 +35,7 @@ object Registro {
             sb.append("======== SESIÓN NUEVA ========\n")
         }
         try { f.writeText(sb.toString(), Charsets.UTF_8) } catch (e: Exception) { }
-        l("ClonaVoz 0.1.0 · " + Build.MANUFACTURER + " " + Build.MODEL + " · Android " + Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ") · ABIs " + Build.SUPPORTED_ABIS.joinToString(","))
+        l("ClonaVoz 0.1.1 · " + Build.MANUFACTURER + " " + Build.MODEL + " · Android " + Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ") · ABIs " + Build.SUPPORTED_ABIS.joinToString(","))
         try {
             val am = ctx.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
             val mi = ActivityManager.MemoryInfo(); am.getMemoryInfo(mi)
