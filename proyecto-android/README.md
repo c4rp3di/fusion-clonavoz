@@ -1,4 +1,4 @@
-# ClonaVoz 0.1.0
+# ClonaVoz 0.1.1
 
 App de prueba: una voz de Piper lee un texto y OpenVoice V2 le cambia el **timbre** para que se parezca al de una muestra tuya.
 Paquete `com.optimo.clonavoz`. Compila con Fusion igual que Optimo Voces (AGP 8.5.0, Kotlin 1.9.24, JDK 17, minSdk 26).
